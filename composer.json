@@ -1,0 +1,40 @@
+{
+    "name": "psc-acme/module-catalog",
+    "description": "Package module-catalog for psc-acme organization",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Philipp Scheit",
+            "email": "p.scheit@packagist.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "PscAcme\\ModuleCatalog\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.2",
+        "symfony/cache": "^7.0",
+        "symfony/serializer": "^7.0",
+        "illuminate/database": "^11.0",
+        "doctrine/doctrine-bundle": "^2.13",
+        "symfony/filesystem": "^7.0",
+        "doctrine/dbal": "^4.0"
+    },
+    "require-dev": {
+        "rector/rector": "^1.0"
+    },
+    "minimum-stability": "stable",
+    "config": {
+        "secure-http": false
+    },
+    "repositories": {
+        "private-packagist": {
+            "type": "composer",
+            "url": "http://repo.packagist.com.lo/psc-acme/"
+        },
+        "packagist.org": false
+    }
+}
